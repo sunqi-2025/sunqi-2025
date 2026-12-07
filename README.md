@@ -1,3 +1,49 @@
+[English](#en) | [简体中文](#zh-cn)
+
+<a id="en"></a>
+### Hi, I'm Sun Qi
+
+> **QA & AI Testing Engineer** · Building zero-dependency Agent Skills, precision testing CLIs, and security guardrails for software engineering workflows.
+
+I have 4+ years of software testing and quality engineering experience in cybersecurity product lines, covering release acceptance, multi-database compatibility testing, high-concurrency load testing, API & code security review, and production error-log diagnostics. Recently, I have focused on testing and evaluating LLM and AI Agent applications, building practical Agent Skills and MCP tools for testing, operations, and security auditing.
+
+---
+
+### Open-Source Projects
+
+| Repository | Positioning | Highlights |
+| :--- | :--- | :--- |
+| **[agent-skill-eval-kit](https://github.com/sunqi-2025/agent-skill-eval-kit)** | Agent Skill static security auditor & 5-gate evaluation rubric (`SKILL.md` Auditor & 5-Gate Rubric) | Zero-dependency Python CLI · Bilingual (EN/ZH) · P0/P1 security gates · CI-driven |
+| **[git-diff-test-scope](https://github.com/sunqi-2025/git-diff-test-scope)** | Offline Git diff impact analyzer & `P0/P1/P2` regression scope planner | Spring / FastAPI / Flask / Express / NestJS routes & DB tables · Blind-spot reminders |
+| **[har-to-jmx-lite](https://github.com/sunqi-2025/har-to-jmx-lite)** | Browser HAR capture to redacted API docs & JMeter 5.6 `.jmx` test plans | Auto noise filtering · Credential redaction & parameterization · 417 mitigation · XML/leak checks |
+
+---
+
+### Focus Areas
+
+- **Release Acceptance & Change-Impact Review**: Checking affected APIs, database tables, and permission boundaries against code changes before release; verifying release packages, images, and schema migration scripts; running deployment smoke tests and multi-round regression in Kubernetes test environments.
+- **Database Compatibility & Load Testing**: SQL compatibility checks, persistence verification, and JMeter stepped/soak load testing across DM8, OceanBase, GoldenDB, openGauss, PanWeiDB, MySQL, and PostgreSQL.
+- **API Contract & Security Testing**: Automation and contract checks with Playwright, JMeter, Pytest, Postman, and HAR captures; combining Semgrep static scanning to investigate auth bypass, SQL injection, plaintext credentials, and weak configs, with manual false-positive verification before filing issues.
+- **LLM & Agent Skill Evaluation**: Testing multi-turn tool calls (MCP) parameter passing, output accuracy, and edge/error branches, pairing deterministic scripts with an independent judge mechanism to control false positives.
+
+### Tech Stack
+
+`Python` · `Shell/Bash` · `TypeScript` · `Docker` · `Kubernetes` · `Linux` · `Playwright` · `JMeter` · `Pytest` · `Postman` · `Semgrep` · `MySQL` · `PostgreSQL` · `DM8` · `OceanBase` · `GoldenDB` · `openGauss` · `Agent Skill` · `MCP`
+
+---
+
+### 5 Things I Check When Evaluating Workflow Skills
+
+1. **Clear trigger boundaries**: Positive requests match reliably without hijacking unrelated instructions.
+2. **Deterministic steps in scripts**: Counting, scanning, contract assertions, and parsing run in code instead of relying on model guesses.
+3. **Large logs saved to disk first**: Persist hundreds or thousands of lines of output to files and return summaries rather than blowing up the context window.
+4. **Safety guardrails locked in code**: Enforce read-only rules, environment allowlists, write-protection checks, and credential redaction in code rather than prompts alone.
+5. **Graceful handling of errors and dirty data**: Report 4xx/5xx errors, empty responses, or missing parameters honestly as blocked instead of fabricating a pass.
+
+---
+
+<a id="zh-cn"></a>
+
 ### 你好，我是 Sun Qi
 
 > **QA & AI Testing Engineer** · Building zero-dependency Agent Skills, precision testing CLIs, and security guardrails for software engineering workflows.
